@@ -4,9 +4,7 @@
 
 OUTPOST is a 3D educational resource-management game developed for the NASA Space Apps Challenge. Take command of a base on the Moon or Mars and balance power, water, oxygen and food while caring for your astronauts.
 
-> **Play online:** [Add your GitHub Pages game URL here]
->
-> **Presentation:** [Add your presentation URL here]
+> **Play online:** https://jibrankhanse.github.io/Outpost-by-Nexora.IMS/
 
 ## Your mission
 
@@ -87,8 +85,8 @@ The browser game is packaged in a self-contained HTML file. A native Windows ins
 
 | File | Purpose |
 | --- | --- |
-| `outpost-v6.html` | Newer browser-game version. |
-| `outpost-v4.html` | Earlier browser-game version. |
+
+| `index.html` | browser-game |
 | `OUTPOST — Junior Astronaut Mission Trainer.pptx` | Project presentation. |
 | `README.md` | Project overview and launch instructions. |
 
@@ -96,8 +94,7 @@ If you upload only the newer game as `index.html`, update this table to match yo
 
 ## Team and credits
 
-- **Team:** [Add team name and members]
-- **Contributions:** [Add each member's role]
+- **Team:** Nexora
 - **Challenge:** Junior Astronaut Mission Trainer — NASA Space Apps Challenge
 - **AI assistance:** Claude assisted with the original code, procedural models, sounds and voice lines. ChatGPT/Codex assisted with subsequent gameplay, interface and documentation revisions. The team reviewed and refined the work.
 - **3D library:** Three.js; retain the applicable MIT licence and copyright notice.
@@ -110,8 +107,5 @@ OUTPOST is a hackathon prototype. Browser and device performance may vary; cross
 
 To report a problem, open a GitHub issue with the game version, browser, device, steps to reproduce it, and a screenshot if useful. Suggestions that make the game clearer and more engaging for younger players are welcome.
 
-## Licence
-
-A project licence has not yet been specified in this README. The project owners should choose and include a `LICENSE` file before stating reuse permissions. Third-party components retain their own licences.
 
 <!-- Before publishing: add the playable and presentation URLs, complete team details, confirm the licence, and update the file table to match the uploaded repository. Add actual gameplay screenshots if available. -->
